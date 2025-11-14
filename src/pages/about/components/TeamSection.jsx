@@ -74,7 +74,7 @@ const TeamSection = () => {
 
               <div className="bg-card border-2 border-concrete hover:border-accent transition-colors duration-300 overflow-hidden">
                 {/* Image Placeholder Section */}
-                <div className="relative h-48 sm:h-64 lg:h-80 overflow-hidden flex items-center justify-center bg-concrete-light">
+                <div className="relative h-48 sm:h-64 lg:h-80 overflow-hidden flex items-center justify-center bg-[#5FBDFF]">
                   <div className="text-center">
                     <Icon name="User" size={32} className="sm:w-10 sm:h-10 lg:w-12 lg:h-12 text-concrete-dark mx-auto mb-2 sm:mb-4" />
                     <div className="text-sm sm:text-base text-concrete-dark font-medium">Team Member</div>
@@ -110,7 +110,7 @@ const TeamSection = () => {
                   </div>
 
                   {/* Philosophy Quote */}
-                  <blockquote className="text-muted-foreground italic leading-relaxed mb-4 sm:mb-6 border-l-4 border-accent pl-3 sm:pl-4 text-sm sm:text-base">
+                  <blockquote className="text-muted-foreground italic leading-relaxed mb-4 sm:mb-6 border-l-4 border-black pl-3 sm:pl-4 text-sm sm:text-base">
                     {member?.philosophy}
                   </blockquote>
 

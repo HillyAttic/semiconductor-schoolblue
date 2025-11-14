@@ -63,7 +63,7 @@ const IndustryFocus = () => {
   ];
 
   return (
-    <section className="py-12 sm:py-16 bg-concrete-light">
+    <section className="py-12 sm:py-16" style={{ backgroundColor: '#ffffff' }}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-8 sm:mb-12">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-primary mb-3 sm:mb-4">
@@ -84,9 +84,10 @@ const IndustryFocus = () => {
                   onClick={() => setActiveIndustry(index)}
                   className={`w-full text-left p-3 sm:p-4 border-2 transition-all duration-300 ${
                     activeIndustry === index
-                      ? 'border-accent bg-accent text-white' :'border-concrete bg-card text-primary hover:border-accent/50'
+                      ? 'text-primary' :'border-concrete bg-card text-primary hover:border-accent/50'
                   }`}
                   style={{
+                    ...(activeIndustry === index ? { backgroundColor: '#ffffff', borderColor: '#ffffff' } : {}),
                     boxShadow: activeIndustry === index ? '4px 4px 0px #000000' : '2px 2px 0px #000000'
                   }}
                   whileHover={{ scale: 1.02 }}
@@ -95,13 +96,14 @@ const IndustryFocus = () => {
                   <div className="flex items-center space-x-2 sm:space-x-3">
                     <div className={`w-8 h-8 sm:w-10 sm:h-10 border-2 flex items-center justify-center ${
                       activeIndustry === index
-                        ? 'border-white bg-white' :'border-primary bg-concrete-light'
-                    }`}>
+                        ? 'border-white bg-white' :''
+                    }`}
+                    style={activeIndustry !== index ? { backgroundColor: '#ffffff', borderColor: '#000000' } : {}}>
                       <Icon
                         name={industry?.icon}
                         size={16}
                         className="sm:w-5 sm:h-5"
-                        color={activeIndustry === index ? "#FF6B35" : "#1A1A1A"}
+                        color={activeIndustry === index ? "#5fbdff" : "#1A1A1A"}
                       />
                     </div>
                     <div>
@@ -129,7 +131,7 @@ const IndustryFocus = () => {
               style={{ boxShadow: '8px 8px 0px #000000' }}
             >
               <div className="flex items-center space-x-3 sm:space-x-4 mb-4 sm:mb-6">
-                <div className="w-12 h-12 sm:w-16 sm:h-16 bg-accent border-2 border-primary flex items-center justify-center rotate-12">
+                <div className="w-12 h-12 sm:w-16 sm:h-16 border-2 flex items-center justify-center rotate-12" style={{ backgroundColor: '#000000', borderColor: '#FFFFFF' }}>
                   <Icon name={industries?.[activeIndustry]?.icon} size={24} className="sm:w-8 sm:h-8" color="#FFFFFF" />
                 </div>
                 <div>
@@ -152,7 +154,7 @@ const IndustryFocus = () => {
                   <div className="space-y-2">
                     {industries?.[activeIndustry]?.challenges?.map((challenge, index) => (
                       <div key={index} className="flex items-start space-x-2">
-                        <div className="w-2 h-2 bg-conversion mt-1.5 sm:mt-2"></div>
+                        <div className="w-2 h-2 mt-1.5 sm:mt-2" style={{ backgroundColor: '#000000' }}></div>
                         <span className="text-xs sm:text-sm text-muted-foreground">{challenge}</span>
                       </div>
                     ))}
@@ -168,7 +170,7 @@ const IndustryFocus = () => {
                   <div className="space-y-2">
                     {industries?.[activeIndustry]?.solutions?.map((solution, index) => (
                       <div key={index} className="flex items-start space-x-2">
-                        <div className="w-2 h-2 bg-accent mt-1.5 sm:mt-2"></div>
+                        <div className="w-2 h-2 mt-1.5 sm:mt-2" style={{ backgroundColor: '#000000' }}></div>
                         <span className="text-xs sm:text-sm text-muted-foreground">{solution}</span>
                       </div>
                     ))}
@@ -177,7 +179,7 @@ const IndustryFocus = () => {
               </div>
 
               {/* Case Study & Clients */}
-              <div className="pt-4 sm:pt-6 border-t-2 border-concrete-light">
+              <div className="pt-4 sm:pt-6 border-t-2" style={{ borderColor: '#000000' }}>
                 <div className="grid sm:grid-cols-2 gap-4 sm:gap-6">
                   <div>
                     <h4 className="font-bold text-primary mb-2 flex items-center text-sm sm:text-base">
@@ -200,7 +202,8 @@ const IndustryFocus = () => {
                       {industries?.[activeIndustry]?.clients?.map((client, index) => (
                         <span
                           key={index}
-                          className="text-xs bg-concrete-light text-primary px-2 py-1 font-medium"
+                          className="text-xs text-primary px-2 py-1 font-medium"
+                          style={{ backgroundColor: '#ffffff' }}
                         >
                           {client}
                         </span>

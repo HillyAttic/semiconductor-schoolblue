@@ -81,7 +81,7 @@ const ProcessTimeline = () => {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <span className="inline-block px-4 py-2 bg-tan text-primary text-sm font-bold uppercase tracking-wider border-2 border-primary mb-6">
+          <span className="inline-block px-4 py-2 bg-tan text-primary text-sm font-bold uppercase tracking-wider border-2 border-black mb-6">
             Learning Timeline
           </span>
 
@@ -119,7 +119,7 @@ const ProcessTimeline = () => {
                     <div className="flex flex-col lg:flex-row lg:items-start lg:justify-between mb-6">
                       <div className="mb-4 lg:mb-0">
                         <div className="flex items-center space-x-3 mb-2">
-                          <span className={`px-3 py-1 ${item?.color} text-white text-sm font-bold uppercase tracking-wider`}>
+                          <span className="px-3 py-1 text-white text-sm font-bold uppercase tracking-wider border border-black" style={{ backgroundColor: '#ffffff', color: '#000000' }}>
                             {item?.week}
                           </span>
                           <span className="text-sm font-medium text-muted-foreground uppercase tracking-wider">
@@ -153,7 +153,7 @@ const ProcessTimeline = () => {
                         </ul>
                       </div>
                       
-                      <div className="bg-muted border-l-4 border-accent p-6">
+                      <div className="border-l-2 border-black p-6" style={{ backgroundColor: '#ffffff' }}>
                         <h4 className="text-lg font-bold text-primary mb-3 flex items-center">
                           <Icon name="CheckCircle" size={18} className="mr-2" />
                           Phase Completion

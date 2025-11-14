@@ -307,7 +307,7 @@ const Contact = () => {
                       onClick={handleNext}
                       iconName="ArrowRight"
                       iconPosition="right"
-                      className="bg-accent hover:bg-accent/90 text-accent-foreground font-bold border-2 border-accent brutalist-shadow hover:shadow-none transition-all duration-300"
+                      className="bg-white hover:bg-accent/90 text-accent-foreground font-bold border-2 border-accent brutalist-shadow hover:shadow-none transition-all duration-300"
                     >
                       {currentStep === steps?.length ? 'Review & Submit' : 'Next Step'}
                     </Button>
@@ -357,8 +357,8 @@ const Contact = () => {
               {/* Brand */}
               <div className="md:col-span-2">
                 <div className="flex items-center space-x-2 mb-4">
-                  <div className="w-8 h-8 bg-primary border-2 border-primary">
-                    <div className="w-full h-full bg-accent transform translate-x-1 translate-y-1"></div>
+                  <div className="w-8 h-8 bg-black border-2 border-white">
+                    <div className="w-full h-full bg-white transform translate-x-1 translate-y-1"></div>
                   </div>
                   <span className="text-xl font-black text-primary">Semiconductor School</span>
                 </div>
@@ -428,7 +428,7 @@ const Contact = () => {
               </div>
             </div>
 
-            <div className="border-t-2 border-concrete-light mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
+            <div className="border-t-2 border-black mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
               <p className="text-sm text-muted-foreground">
                 © {new Date()?.getFullYear()} Semiconductor School. Building India's chip talent pipeline.
               </p>

@@ -87,7 +87,7 @@ const ProcessDocumentation = ({ processSteps }) => {
               </div>
 
               {/* Key Insights */}
-              <div className="p-6 bg-accent/10 border-2 border-accent">
+              <div className="p-6 bg-[#5FBDFF] border-2 border-accent">
                 <h4 className="font-bold text-primary mb-3 flex items-center space-x-2">
                   <Icon name="Lightbulb" size={20} />
                   <span>Key Insight</span>
@@ -107,7 +107,7 @@ const ProcessDocumentation = ({ processSteps }) => {
                     <div className="text-concrete-dark text-sm">Process Visualization</div>
                   </div>
                 </div>
-                <div className="absolute -bottom-3 -right-3 bg-primary text-primary-foreground px-3 py-1 text-sm font-semibold border-2 border-primary">
+                <div className="absolute -bottom-3 -right-3 bg-[#5FBDFF] text-primary-foreground px-3 py-1 text-sm font-semibold border-2 border-black">
                   Process Step
                 </div>
               </div>

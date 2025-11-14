@@ -54,7 +54,7 @@ const TechnicalSpecs = ({ specifications, challenges }) => {
               {specifications?.[activeTab]?.map((spec, index) => (
                 <div key={index} className="p-6 bg-card border-2 border-concrete">
                   <div className="flex items-start space-x-4">
-                    <div className="w-8 h-8 bg-accent border-2 border-accent flex items-center justify-center flex-shrink-0 mt-1">
+                    <div className="w-8 h-8 bg-black border-2 border-accent flex items-center justify-center flex-shrink-0 mt-1">
                       <Icon name="Check" size={16} color="white" />
                     </div>
                     <div className="flex-1">
@@ -67,7 +67,7 @@ const TechnicalSpecs = ({ specifications, challenges }) => {
                           {spec?.technologies?.map((tech, idx) => (
                             <span
                               key={idx}
-                              className="px-2 py-1 bg-concrete-light text-xs font-medium text-primary border border-concrete"
+                              className="px-2 py-1 bg-[#5FBDFF] text-xs font-medium text-primary border border-concrete"
                             >
                               {tech}
                             </span>
@@ -91,7 +91,7 @@ const TechnicalSpecs = ({ specifications, challenges }) => {
                   {/* Challenge */}
                   <div className="p-6 bg-card border-2 border-concrete">
                     <div className="flex items-start space-x-4">
-                      <div className="w-8 h-8 bg-warning border-2 border-warning flex items-center justify-center flex-shrink-0 mt-1">
+                      <div className="w-8 h-8 bg-black border-2 border-white flex items-center justify-center flex-shrink-0 mt-1">
                         <Icon name="AlertTriangle" size={16} color="white" />
                       </div>
                       <div>
@@ -104,9 +104,9 @@ const TechnicalSpecs = ({ specifications, challenges }) => {
                   </div>
 
                   {/* Solution */}
-                  <div className="p-6 bg-success/10 border-2 border-success">
+                  <div className="p-6 bg-success/10 border-2 border-white">
                     <div className="flex items-start space-x-4">
-                      <div className="w-8 h-8 bg-success border-2 border-success flex items-center justify-center flex-shrink-0 mt-1">
+                      <div className="w-8 h-8 bg-black border-2 border-white flex items-center justify-center flex-shrink-0 mt-1">
                         <Icon name="CheckCircle" size={16} color="white" />
                       </div>
                       <div>
@@ -126,7 +126,7 @@ const TechnicalSpecs = ({ specifications, challenges }) => {
               ))}
 
               {/* Performance Metrics */}
-              <div className="p-6 bg-accent/10 border-2 border-accent">
+              <div className="p-6 bg-[#5FBDFF] border-2 border-accent">
                 <h4 className="font-bold text-primary mb-4 flex items-center space-x-2">
                   <Icon name="BarChart3" size={20} />
                   <span>Performance Metrics</span>

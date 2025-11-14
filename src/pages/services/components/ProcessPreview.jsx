@@ -57,19 +57,21 @@ const ProcessPreview = () => {
                 key={index}
                 className={`border-2 p-4 sm:p-6 cursor-pointer transition-all duration-300 ${
                   activeStep === index
-                    ? 'border-accent bg-accent/5' :'border-concrete bg-card hover:border-accent/50'
+                    ? 'bg-accent/5' :'border-concrete bg-card hover:border-accent/50'
                 }`}
                 style={{
-                  boxShadow: activeStep === index ? '6px 6px 0px #FF6B35' : '3px 3px 0px #000000'
+                  ...(activeStep === index ? { borderColor: '#000000' } : {}),
+                  boxShadow: activeStep === index ? '6px 6px 0px #ffffff' : '3px 3px 0px #000000'
                 }}
                 onClick={() => setActiveStep(index)}
                 whileHover={{ scale: 1.02 }}
                 transition={{ duration: 0.2 }}
               >
                 <div className="flex items-start space-x-3 sm:space-x-4">
-                  <div className={`w-10 h-10 sm:w-12 sm:h-12 border-2 border-primary flex items-center justify-center transition-all duration-300 ${
-                    activeStep === index ? 'bg-accent rotate-12' : 'bg-concrete-light'
-                  }`}>
+                  <div className={`w-10 h-10 sm:w-12 sm:h-12 border-2 flex items-center justify-center transition-all duration-300 ${
+                    activeStep === index ? 'rotate-12' : ''
+                  }`}
+                  style={activeStep === index ? { backgroundColor: '#000000', borderColor: '#ffffff' } : { backgroundColor: '#ffffff', borderColor: '#000000' }}>
                     <Icon
                       name={step?.icon}
                       size={20}
@@ -103,8 +105,8 @@ const ProcessPreview = () => {
             style={{ boxShadow: '8px 8px 0px #000000' }}
           >
             <div className="flex items-center space-x-3 sm:space-x-4 mb-4 sm:mb-6">
-              <div className="w-12 h-12 sm:w-16 sm:h-16 bg-accent border-2 border-primary flex items-center justify-center rotate-12">
-                <Icon name={processSteps?.[activeStep]?.icon} size={24} className="sm:w-8 sm:h-8" color="#FFFFFF" />
+              <div className="w-12 h-12 sm:w-16 sm:h-16 border-2 flex items-center justify-center rotate-12" style={{ backgroundColor: '#000000', borderColor: '#FFFFFF' }}>
+                <Icon name={processSteps?.[activeStep]?.icon} size={24} className="sm:w-8 sm:h-8 text-black" color="#000000" />
               </div>
               <div>
                 <h3 className="text-lg sm:text-2xl font-black text-primary">
@@ -129,9 +131,10 @@ const ProcessPreview = () => {
                 {processSteps?.[activeStep]?.deliverables?.map((deliverable, index) => (
                   <div
                     key={index}
-                    className="flex items-center space-x-2 p-2 bg-concrete-light"
+                    className="flex items-center space-x-2 p-2"
+                    style={{ backgroundColor: '#5fbdff' }}
                   >
-                    <div className="w-2 h-2 bg-accent"></div>
+                    <div className="w-2 h-2" style={{ backgroundColor: '#000000' }}></div>
                     <span className="text-xs sm:text-sm font-medium text-primary">{deliverable}</span>
                   </div>
                 ))}
@@ -141,7 +144,8 @@ const ProcessPreview = () => {
             <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
               <Button
                 variant="default"
-                className="bg-conversion hover:bg-conversion/90 text-white font-bold border-2 border-conversion w-full sm:w-auto"
+                className="text-primary font-bold border-2 w-full sm:w-auto"
+                style={{ backgroundColor: '#ffffff', borderColor: '#000000' }}
                 iconName="MessageCircle"
                 iconPosition="left"
               >
@@ -151,7 +155,7 @@ const ProcessPreview = () => {
                 variant="outline"
                 iconName="ExternalLink"
                 iconPosition="right"
-                className="w-full sm:w-auto"
+                className="w-full sm:w-auto hover:bg-white"
               >
                 View Full Curriculum
               </Button>

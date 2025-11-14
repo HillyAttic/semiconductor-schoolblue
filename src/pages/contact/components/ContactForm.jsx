@@ -359,7 +359,7 @@ const ContactForm = ({ formData, onChange, onSubmit, error, isSubmitting }) => {
           loading={isSubmitting}
           iconName="Send"
           iconPosition="right"
-          className="bg-accent hover:bg-accent/90 text-accent-foreground font-bold border-2 border-accent brutalist-shadow hover:shadow-none transition-all duration-300"
+          className="bg-white hover:bg-accent/90 text-accent-foreground font-bold border-2 border-accent brutalist-shadow hover:shadow-none transition-all duration-300"
         >
           {isSubmitting ? 'Submitting Application...' : `Apply as ${formData?.role === 'student' ? 'Student' : 'Tutor'}`}
         </Button>

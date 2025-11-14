@@ -78,8 +78,8 @@ const WorkShowcase = () => {
                           transform-gpu group"
                 {...cardHoverProps}
               >
-                <div className="aspect-video bg-concrete-light flex items-center justify-center">
-                  <div className="text-4xl font-black text-primary/10">0{project?.id}</div>
+                <div className="aspect-video flex items-center justify-center" style={{ backgroundColor: '#ffffff' }}>
+                  <div className="text-4xl font-black" style={{ color: '#000000', opacity: 0.1 }}>0{project?.id}</div>
                 </div>
                 
                 <div className="p-4 md:p-6 transition-colors duration-300 group-hover:bg-gray-50">

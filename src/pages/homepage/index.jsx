@@ -26,8 +26,8 @@ const Homepage = () => {
             {/* Brand */}
             <div className="md:col-span-2">
               <div className="flex items-center space-x-2 mb-4">
-                <div className="w-8 h-8 bg-primary border-2 border-primary">
-                  <div className="w-full h-full bg-accent transform translate-x-1 translate-y-1"></div>
+                <div className="w-8 h-8 bg-black border-2 border-white">
+                  <div className="w-full h-full bg-white transform translate-x-1 translate-y-1"></div>
                 </div>
                 <span className="text-xl font-black text-primary">Semiconductor School</span>
               </div>
@@ -97,7 +97,7 @@ const Homepage = () => {
             </div>
           </div>
 
-          <div className="border-t-2 border-concrete-light mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
+          <div className="border-t-2 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center" style={{ borderColor: '#000000' }}>
             <p className="text-sm text-muted-foreground">
               © {new Date()?.getFullYear()} Semiconductor School. All rights reserved.
             </p>

@@ -72,7 +72,7 @@ const CaseStudyHero = ({ caseStudy, onNavigate }) => {
 
           {/* Hero Image Placeholder */}
           <div className="relative">
-            <div className="aspect-square bg-concrete-light border-4 border-concrete flex items-center justify-center brutalist-shadow">
+            <div className="aspect-square border-4 border-concrete flex items-center justify-center brutalist-shadow" style={{ backgroundColor: '#ffffff' }}>
               <div className="text-center">
                 <Icon name="Image" size={48} className="text-concrete-dark mx-auto mb-4" />
                 <div className="text-concrete-dark font-bold">Project Visualization</div>
@@ -80,7 +80,7 @@ const CaseStudyHero = ({ caseStudy, onNavigate }) => {
             </div>
             
             {/* Floating Stats */}
-            <div className="absolute -bottom-6 -right-6 bg-conversion text-white p-6 border-4 border-conversion brutalist-shadow">
+            <div className="absolute -bottom-6 -right-6 bg-[#5FBDFF] text-white p-6 border-4 border-[#5FBDFF] brutalist-shadow">
               <div className="text-center">
                 <div className="text-2xl font-black">{caseStudy?.projectDuration}</div>
                 <div className="text-sm font-semibold uppercase">Duration</div>

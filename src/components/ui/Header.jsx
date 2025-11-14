@@ -63,8 +63,8 @@ const Header = () => {
               className="flex items-center space-x-2 group"
               onClick={closeMobileMenu}
             >
-              <div className="w-8 h-8 bg-primary border-2 border-primary transform group-hover:rotate-12 transition-transform duration-300">
-                <div className="w-full h-full bg-accent transform translate-x-1 translate-y-1 group-hover:translate-x-0 group-hover:translate-y-0 transition-transform duration-300"></div>
+              <div className="w-8 h-8 bg-black border-2 border-white transform group-hover:rotate-12 transition-transform duration-300">
+                <div className="w-full h-full bg-white transform translate-x-1 translate-y-1 group-hover:translate-x-0 group-hover:translate-y-0 transition-transform duration-300"></div>
               </div>
               <span className="text-xl font-black text-primary tracking-tight">
                 Semiconductor School
@@ -77,16 +77,16 @@ const Header = () => {
                 <Link
                   key={item?.path}
                   to={item?.path}
-                  className={`relative px-3 py-2 text-sm font-semibold transition-colors duration-300 group ${
+                  className={`relative px-3 py-2 text-sm font-semibold transition-colors duration-300 group no-underline ${
                     isActivePath(item?.path)
                       ? 'text-primary' :'text-muted-foreground hover:text-primary'
                   }`}
                 >
                   <span className="relative z-10">{item?.name}</span>
                   {isActivePath(item?.path) && (
-                    <div className="absolute inset-0 bg-accent transform -skew-x-12 scale-110"></div>
+                    <div className="absolute inset-0 bg-white transform -skew-x-12 scale-110"></div>
                   )}
-                  <div className="absolute inset-0 bg-concrete-light transform -skew-x-12 scale-0 group-hover:scale-110 transition-transform duration-300"></div>
+                  <div className="absolute inset-0 bg-[#5FBDFF] transform -skew-x-12 scale-0 group-hover:scale-110 transition-transform duration-300"></div>
                 </Link>
               ))}
             </nav>
@@ -96,7 +96,8 @@ const Header = () => {
               <Button 
                 variant="default" 
                 onClick={handleBriefPopupOpen}
-                className="bg-conversion hover:bg-conversion/90 text-white font-bold border-2 border-conversion brutalist-shadow hover:shadow-brutalist-sm transition-all duration-300"
+                className="text-primary font-bold border-2 brutalist-shadow hover:shadow-brutalist-sm transition-all duration-300"
+                style={{ backgroundColor: '#ffffff', borderColor: '#000000' }}
               >
                 Start Your Cohort
               </Button>
@@ -139,7 +140,8 @@ const Header = () => {
                   variant="default" 
                   fullWidth
                   onClick={handleBriefPopupOpen}
-                  className="bg-conversion hover:bg-conversion/90 text-white font-bold border-2 border-conversion"
+                  className="text-primary font-bold border-2"
+                  style={{ backgroundColor: '#ffffff', borderColor: '#000000' }}
                 >
                   Start Your Cohort
                 </Button>

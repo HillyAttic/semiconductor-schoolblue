@@ -407,7 +407,7 @@ const CaseStudyPage = () => {
           
           <main>
             {/* Hero Section */}
-            <section className="pt-32 pb-16 bg-primary text-primary-foreground">
+            <section className="pt-32 pb-16 text-primary-foreground" style={{ backgroundColor: '#5fbdff' }}>
               <div className="container mx-auto px-6 lg:px-8 text-center">
                 <h1 className="text-4xl lg:text-6xl font-black mb-6">
                   Our Case Studies
@@ -425,10 +425,10 @@ const CaseStudyPage = () => {
                   {CASE_STUDIES?.map((study) => (
                     <div 
                       key={study?.id}
-                      className="bg-card border-2 border-concrete hover:border-accent transition-colors duration-300 brutalist-shadow cursor-pointer group"
+                      className="bg-card border-2 border-concrete hover:border-white transition-colors duration-300 brutalist-shadow cursor-pointer group"
                       onClick={() => navigate(`/case-study/${study?.slug}`)}
                     >
-                      <div className="aspect-video bg-concrete-light overflow-hidden">
+                      <div className="aspect-video overflow-hidden" style={{ backgroundColor: '#ffffff' }}>
                         <img
                           src={study?.heroImage}
                           alt={study?.heroImageAlt}
@@ -437,7 +437,7 @@ const CaseStudyPage = () => {
                       </div>
                       <div className="p-6">
                         <div className="flex items-center justify-between mb-4">
-                          <span className="px-3 py-1 bg-accent text-accent-foreground text-sm font-bold border border-accent">
+                          <span className="px-3 py-1 text-primary text-sm font-bold border" style={{ backgroundColor: '#ffffff', borderColor: '#000000' }}>
                             {study?.category}
                           </span>
                           <span className="text-muted-foreground text-sm font-medium">
@@ -473,7 +473,7 @@ const CaseStudyPage = () => {
             </section>
 
             {/* CTA Section */}
-            <section className="py-16 bg-accent text-accent-foreground">
+            <section className="py-16 text-accent-foreground" style={{ backgroundColor: '#5fbdff' }}>
               <div className="container mx-auto px-6 lg:px-8 text-center">
                 <div className="max-w-3xl mx-auto">
                   <h2 className="text-3xl lg:text-4xl font-black mb-6">
@@ -484,7 +484,7 @@ const CaseStudyPage = () => {
                   </p>
                   <Button
                     variant="outline"
-                    className="border-2 border-accent-foreground text-accent-foreground hover:bg-accent-foreground hover:text-accent"
+                    className="border-2 border-accent-foreground text-accent-foreground hover:bg-white"
                     iconName="ArrowRight"
                     iconPosition="right"
                     onClick={() => navigate('/contact')}
@@ -513,7 +513,7 @@ const CaseStudyPage = () => {
           <div className="min-h-screen bg-background flex items-center justify-center">
             <div className="text-center">
               <h1 className="text-2xl font-bold text-primary mb-4">Case Study Not Found</h1>
-              <Button onClick={() => navigate('/case-study')}>
+              <Button className="bg-white" onClick={() => navigate('/case-study')}>
                 View All Case Studies
               </Button>
             </div>
@@ -573,7 +573,7 @@ const CaseStudyPage = () => {
           <RelatedCaseStudies relatedStudies={relatedStudies} />
 
           {/* CTA Section */}
-          <section className="py-16 bg-primary text-primary-foreground">
+          <section className="py-16 text-primary-foreground" style={{ backgroundColor: '#5fbdff' }}>
             <div className="container mx-auto px-6 lg:px-8 text-center">
               <div className="max-w-3xl mx-auto">
                 <h2 className="text-3xl lg:text-4xl font-black mb-6">
@@ -585,7 +585,7 @@ const CaseStudyPage = () => {
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <Button
                     variant="default"
-                    className="bg-accent hover:bg-accent/90 text-accent-foreground border-2 border-accent brutalist-shadow"
+                    className="bg-white hover:bg-accent/90 text-accent-foreground border-2 border-black brutalist-shadow"
                     iconName="ArrowRight"
                     iconPosition="right"
                     onClick={() => navigate('/contact')}>
@@ -607,7 +607,7 @@ const CaseStudyPage = () => {
         {/* Scroll to Top Button */}
         <button
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-          className="fixed bottom-4 right-4 sm:bottom-8 sm:right-8 w-10 h-10 sm:w-12 sm:h-12 bg-accent text-accent-foreground border-2 border-accent hover:bg-accent/90 transition-colors duration-300 brutalist-shadow z-50"
+          className="fixed bottom-4 right-4 sm:bottom-8 sm:right-8 w-10 h-10 sm:w-12 sm:h-12 bg-white text-accent-foreground border-2 border-black hover:bg-accent/90 transition-colors duration-300 brutalist-shadow z-50"
           aria-label="Scroll to top"
         >
           <AppIcon name="ArrowUp" size={16} className="sm:w-5 sm:h-5 mx-auto" />

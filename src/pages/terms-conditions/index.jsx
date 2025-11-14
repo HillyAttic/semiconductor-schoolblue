@@ -301,8 +301,8 @@ const TermsConditions = () => {
               {/* Brand */}
               <div className="sm:col-span-2 lg:col-span-2">
                 <div className="flex items-center space-x-2 mb-4">
-                  <div className="w-6 h-6 sm:w-8 sm:h-8 bg-primary border-2 border-primary">
-                    <div className="w-full h-full bg-accent transform translate-x-1 translate-y-1"></div>
+                  <div className="w-6 h-6 sm:w-8 sm:h-8 bg-black border-2 border-white">
+                    <div className="w-full h-full bg-white transform translate-x-1 translate-y-1"></div>
                   </div>
                   <span className="text-lg sm:text-xl font-black text-primary">Semiconductor School</span>
                 </div>
@@ -333,7 +333,7 @@ const TermsConditions = () => {
               </div>
             </div>
 
-            <div className="border-t-2 border-concrete-light mt-6 sm:mt-8 pt-6 sm:pt-8 text-center">
+            <div className="border-t-2 border-black mt-6 sm:mt-8 pt-6 sm:pt-8 text-center">
               <p className="text-xs sm:text-sm text-muted-foreground">
                 © {new Date()?.getFullYear()} Semiconductor School. All rights reserved.
               </p>

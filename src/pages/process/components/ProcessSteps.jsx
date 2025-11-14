@@ -48,7 +48,7 @@ Through lab demonstrations and digital twins, you'll witness how pure silicon tr
         "Mentor feedback completed"
       ],
       icon: "Wrench",
-      color: "bg-primary"
+      color: "bg-white"
     },
     {
       id: 3,
@@ -71,7 +71,7 @@ This is where creativity meets precision.`,
         "Mentor sign-off on project prototype"
       ],
       icon: "Cpu",
-      color: "bg-secondary"
+      color: "bg-white"
     },
     {
       id: 4,
@@ -94,7 +94,7 @@ You'll perform diagnostic studies and explore defect analysis techniques — pre
         "Peer review and mentor approval"
       ],
       icon: "Activity",
-      color: "bg-warning"
+      color: "bg-white"
     },
     {
       id: 5,
@@ -117,7 +117,7 @@ We don't just teach you; we prepare you to contribute to the semiconductor revol
         "Certificate of completion awarded"
       ],
       icon: "Rocket",
-      color: "bg-success"
+      color: "bg-white"
     }
   ];
 
@@ -144,7 +144,7 @@ We don't just teach you; we prepare you to contribute to the semiconductor revol
   }, []);
 
   return (
-    <section className="py-20 bg-muted">
+    <section className="py-20" style={{ backgroundColor: '#5fbdff' }}>
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         {processSteps?.map((step, index) => (
           <div
@@ -163,8 +163,8 @@ We don't just teach you; we prepare you to contribute to the semiconductor revol
               >
                 <div className="mb-6">
                   <div className="flex items-center space-x-4 mb-4">
-                    <div className={`w-12 h-12 ${step?.color} border-2 border-primary flex items-center justify-center`}>
-                      <Icon name={step?.icon} size={24} className="text-white" />
+                    <div className={`w-12 h-12 ${step?.color} border-2 border-black flex items-center justify-center`}>
+                      <Icon name={step?.icon} size={24} className="text-black" />
                     </div>
                     <div>
                       <span className="text-sm font-bold text-muted-foreground uppercase tracking-wider">

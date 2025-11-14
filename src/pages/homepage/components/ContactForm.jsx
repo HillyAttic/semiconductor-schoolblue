@@ -15,7 +15,7 @@ const ContactForm = () => {
       };
 
   return (
-    <section className="py-12 md:py-20 bg-primary">
+    <section className="py-12 md:py-20" style={{ backgroundColor: '#5fbdff' }}>
       <div className="brutalist-container">
         <div className="brutalist-grid">
           {/* Header - 12 columns */}
@@ -66,7 +66,8 @@ const ContactForm = () => {
               <Button
                 variant="default"
                 size="lg"
-                className="bg-accent hover:bg-accent text-white font-black px-6 py-4 md:px-12 md:py-6 brutalist-border brutalist-shadow uppercase tracking-wider text-base md:text-xl w-full"
+                className="text-primary font-black px-6 py-4 md:px-12 md:py-6 brutalist-border brutalist-shadow uppercase tracking-wider text-base md:text-xl w-full"
+                style={{ backgroundColor: '#ffffff', borderColor: '#000000' }}
               >
                 ENROLL NOW
               </Button>

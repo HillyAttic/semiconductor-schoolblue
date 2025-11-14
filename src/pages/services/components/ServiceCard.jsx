@@ -10,7 +10,7 @@ const ServiceCard = ({ service, isExpanded, onToggle }) => {
     <motion.div
       layout
       className={`bg-card border-2 border-concrete transition-all duration-300 ${
-        isExpanded ? 'col-span-full' : 'hover:border-accent'
+        isExpanded ? 'col-span-full' : 'hover:border-white'
       }`}
       style={{
         boxShadow: isExpanded ? '12px 12px 0px #000000' : '4px 4px 0px #000000'
@@ -23,9 +23,10 @@ const ServiceCard = ({ service, isExpanded, onToggle }) => {
           onClick={onToggle}
         >
           <div className="flex items-start space-x-3 sm:space-x-4 flex-1">
-            <div className={`w-10 h-10 sm:w-12 sm:h-12 bg-accent border-2 border-primary flex items-center justify-center transition-transform duration-300 ${
+            <div className={`w-10 h-10 sm:w-12 sm:h-12 border-2 flex items-center justify-center transition-transform duration-300 ${
               isExpanded ? 'rotate-12' : 'group-hover:rotate-6'
-            }`}>
+            }`}
+            style={{ backgroundColor: '#000000', borderColor: '#ffffff' }}>
               <Icon name={service?.icon} size={20} className="sm:w-6 sm:h-6" color="#FFFFFF" />
             </div>
             <div className="flex-1">
@@ -52,7 +53,7 @@ const ServiceCard = ({ service, isExpanded, onToggle }) => {
               transition={{ duration: 0.4, ease: 'easeInOut' }}
               className="overflow-hidden"
             >
-              <div className="mt-6 sm:mt-8 pt-4 sm:pt-6 border-t-2 border-concrete-light">
+              <div className="mt-6 sm:mt-8 pt-4 sm:pt-6 border-t-2" style={{ borderColor: '#000000' }}>
                 <div className="grid lg:grid-cols-2 gap-6 sm:gap-8">
                   {/* Features & Deliverables */}
                   <div>
@@ -64,13 +65,15 @@ const ServiceCard = ({ service, isExpanded, onToggle }) => {
                       {service?.features?.map((feature, index) => (
                         <div
                           key={index}
-                          className="flex items-start space-x-2 sm:space-x-3 p-2 sm:p-3 bg-concrete-light hover:bg-accent/10 transition-colors duration-300 cursor-pointer"
+                          className="flex items-start space-x-2 sm:space-x-3 p-2 sm:p-3 border border-black transition-colors duration-300 cursor-pointer"
+                          style={{ backgroundColor: '#ffffff' }}
                           onMouseEnter={() => setHoveredFeature(index)}
                           onMouseLeave={() => setHoveredFeature(null)}
                         >
-                          <div className={`w-2 h-2 bg-accent mt-1.5 sm:mt-2 transition-transform duration-300 ${
+                          <div className={`w-2 h-2 mt-1.5 sm:mt-2 transition-transform duration-300 ${
                             hoveredFeature === index ? 'scale-150' : ''
-                          }`}></div>
+                          }`}
+                          style={{ backgroundColor: '#000000' }}></div>
                           <div>
                             <p className="font-semibold text-primary text-xs sm:text-sm">{feature?.name}</p>
                             <p className="text-muted-foreground text-xs mt-0.5 sm:mt-1">{feature?.description}</p>
@@ -89,7 +92,7 @@ const ServiceCard = ({ service, isExpanded, onToggle }) => {
                     <div className="space-y-3 sm:space-y-4">
                       {service?.process?.map((step, index) => (
                         <div key={index} className="flex items-start space-x-3 sm:space-x-4">
-                          <div className="w-6 h-6 sm:w-8 sm:h-8 bg-primary text-white text-xs font-bold flex items-center justify-center flex-shrink-0">
+                          <div className="w-6 h-6 sm:w-8 sm:h-8 text-primary text-xs font-bold flex items-center justify-center flex-shrink-0 border border-black" style={{ backgroundColor: '#ffffff' }}>
                             {index + 1}
                           </div>
                           <div className="flex-1">
@@ -104,7 +107,7 @@ const ServiceCard = ({ service, isExpanded, onToggle }) => {
                 </div>
 
                 {/* Investment & Case Studies */}
-                <div className="mt-6 sm:mt-8 pt-4 sm:pt-6 border-t-2 border-concrete-light">
+                <div className="mt-6 sm:mt-8 pt-4 sm:pt-6 border-t-2" style={{ borderColor: '#000000' }}>
                   <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-6">
                     {/* Duration & Level */}
                     <div className="bg-background p-3 sm:p-4 border-2 border-concrete">
@@ -126,7 +129,8 @@ const ServiceCard = ({ service, isExpanded, onToggle }) => {
                         {service?.industries?.map((industry, index) => (
                           <span
                             key={index}
-                            className="text-xs bg-concrete-light text-primary px-2 py-1 font-medium"
+                            className="text-xs text-primary px-2 py-1 font-medium"
+                            style={{ backgroundColor: '#ffffff' }}
                           >
                             {industry}
                           </span>
@@ -157,7 +161,8 @@ const ServiceCard = ({ service, isExpanded, onToggle }) => {
                 <div className="mt-4 sm:mt-6 flex flex-col sm:flex-row gap-3 sm:gap-4">
                   <Button
                     variant="default"
-                    className="bg-conversion hover:bg-conversion/90 text-white font-bold border-2 border-conversion w-full sm:w-auto"
+                    className="text-primary font-bold border-2 w-full sm:w-auto"
+                    style={{ backgroundColor: '#ffffff', borderColor: '#000000' }}
                     iconName="MessageCircle"
                     iconPosition="left"
                   >
@@ -167,7 +172,7 @@ const ServiceCard = ({ service, isExpanded, onToggle }) => {
                     variant="outline"
                     iconName="Download"
                     iconPosition="left"
-                    className="w-full sm:w-auto"
+                    className="w-full sm:w-auto hover:bg-white"
                   >
                     View Curriculum
                   </Button>

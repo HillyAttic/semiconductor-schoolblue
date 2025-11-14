@@ -81,7 +81,7 @@ const FoundingStorySection = () => {
               </div>
             </div>
 
-            <div className="bg-primary p-6 sm:p-8 border-2 lg:border-4 border-primary brutalist-shadow">
+            <div className="bg-white p-6 sm:p-8 border-2 border-black brutalist-shadow">
               <h3 className="text-xl sm:text-2xl font-black text-white mb-4 sm:mb-6 leading-tight">
                 What We Built
               </h3>
@@ -123,7 +123,7 @@ const FoundingStorySection = () => {
                 className="relative flex items-start space-x-3 sm:space-x-4 lg:space-x-6 pb-6 lg:pb-8">
 
                   {/* Timeline Dot */}
-                  <div className="flex-shrink-0 w-8 h-8 sm:w-10 sm:h-10 lg:w-12 lg:h-12 bg-accent border-2 lg:border-4 border-primary flex items-center justify-center">
+                  <div className="flex-shrink-0 w-8 h-8 sm:w-10 sm:h-10 lg:w-12 lg:h-12 bg-accent border-2 lg:border-4 border-black flex items-center justify-center">
                     <Icon name={milestone?.icon} size={12} className="sm:w-4 sm:h-4 lg:w-5 lg:h-5 text-white" />
                   </div>
 
@@ -151,14 +151,9 @@ const FoundingStorySection = () => {
           transition={{ duration: 0.8 }}
           className="mt-12 lg:mt-20">
 
-          <div className="relative h-48 sm:h-64 lg:h-96 overflow-hidden border-2 lg:border-4 border-primary brutalist-shadow">
-            <Image
-              src="https://images.unsplash.com/photo-1581091870622-7c71c7f5c730"
-              alt="Semiconductor laboratory and educational environment with wafer processing equipment and student learning spaces"
-              className="w-full h-full object-cover" />
-
-            <div className="absolute inset-0 bg-primary/60 flex items-center justify-center">
-              <div className="text-center text-white max-w-2xl px-4 sm:px-8">
+          <div className="relative h-48 sm:h-64 lg:h-96 overflow-hidden">
+            <div className="w-full h-full bg-[#5FBDFF] flex items-center justify-center">
+              <div className="text-center text-black max-w-2xl px-4 sm:px-8">
                 <h3 className="text-xl sm:text-2xl lg:text-4xl font-black mb-2 sm:mb-4 leading-tight">
                   From Problem to Progress
                 </h3>

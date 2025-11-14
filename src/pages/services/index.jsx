@@ -445,7 +445,7 @@ const ServicesPage = () => {
         <IndustryFocus />
 
         {/* CTA Section */}
-        <section className="py-12 sm:py-16 bg-primary text-white">
+        <section className="py-12 sm:py-16 text-white" style={{ backgroundColor: '#5fbdff' }}>
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -464,7 +464,7 @@ const ServicesPage = () => {
               <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">
                 <Button
                   variant="default"
-                  className="bg-conversion hover:bg-conversion/90 text-white font-bold border-2 border-conversion w-full sm:w-auto"
+                  className="bg-white hover:bg-white text-white font-bold border-2 border-black w-full sm:w-auto"
                   iconName="MessageCircle"
                   iconPosition="left"
                 >
@@ -489,8 +489,8 @@ const ServicesPage = () => {
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
               <div className="sm:col-span-2 lg:col-span-2">
                 <div className="flex items-center space-x-2 mb-4">
-                  <div className="w-6 h-6 sm:w-8 sm:h-8 bg-primary border-2 border-primary">
-                    <div className="w-full h-full bg-accent transform translate-x-1 translate-y-1"></div>
+                  <div className="w-6 h-6 sm:w-8 sm:h-8 bg-black border-2 border-white">
+                    <div className="w-full h-full bg-white transform translate-x-1 translate-y-1"></div>
                   </div>
                   <span className="text-lg sm:text-xl font-black text-primary">Semiconductor School</span>
                 </div>
@@ -531,7 +531,7 @@ const ServicesPage = () => {
               </div>
             </div>
 
-            <div className="border-t-2 border-concrete-light mt-6 sm:mt-8 pt-6 sm:pt-8 flex flex-col sm:flex-row justify-between items-center space-y-3 sm:space-y-0">
+            <div className="border-t-2 border-black mt-6 sm:mt-8 pt-6 sm:pt-8 flex flex-col sm:flex-row justify-between items-center space-y-3 sm:space-y-0">
               <p className="text-xs sm:text-sm text-muted-foreground">
                 © {new Date()?.getFullYear()} Semiconductor School. All rights reserved.
               </p>

@@ -67,7 +67,7 @@ const PhilosophySection = () => {
               <div className="bg-background border-2 border-concrete p-6 sm:p-8 h-full hover:border-accent transition-colors duration-300">
                 <div className="flex items-start space-x-3 sm:space-x-4">
                   <div className="flex-shrink-0">
-                    <div className="w-10 h-10 sm:w-12 sm:h-12 bg-accent border-2 border-primary flex items-center justify-center group-hover:bg-primary group-hover:border-accent transition-colors duration-300">
+                    <div className="w-10 h-10 sm:w-12 sm:h-12 bg-accent border-2 border-black flex items-center justify-center transition-colors duration-300">
                       <Icon
                         name={principle?.icon}
                         size={20}
@@ -95,10 +95,10 @@ const PhilosophySection = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
-          className="bg-primary p-6 sm:p-8 lg:p-12 border-2 lg:border-4 border-primary brutalist-shadow"
+          className="bg-[#5FBDFF] p-6 sm:p-8 lg:p-12 border-2 lg:border-4 border-black brutalist-shadow"
         >
           <div className="max-w-4xl mx-auto text-center">
-            <h3 className="text-2xl sm:text-3xl lg:text-4xl font-black text-white mb-6 sm:mb-8 leading-tight">
+            <h3 className="text-2xl sm:text-3xl lg:text-4xl font-black text-black mb-6 sm:mb-8 leading-tight">
               The Semiconductor School Manifesto
             </h3>
 
@@ -112,8 +112,8 @@ const PhilosophySection = () => {
                   transition={{ duration: 0.6, delay: index * 0.1 }}
                   className="flex items-center justify-center space-x-3 sm:space-x-4"
                 >
-                  <div className="w-2 h-2 bg-accent flex-shrink-0"></div>
-                  <p className="text-sm sm:text-base lg:text-lg text-white font-medium leading-relaxed">
+                  <div className="w-2 h-2 bg-black flex-shrink-0"></div>
+                  <p className="text-sm sm:text-base lg:text-lg text-black font-medium leading-relaxed">
                     {point}
                   </p>
                 </motion.div>
@@ -125,9 +125,9 @@ const PhilosophySection = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8, delay: 0.6 }}
-              className="mt-8 sm:mt-12 pt-6 sm:pt-8 border-t-2 border-accent"
+              className="mt-8 sm:mt-12 pt-6 sm:pt-8 border-t-2 border-black"
             >
-              <p className="text-lg sm:text-xl text-accent font-bold leading-relaxed">
+              <p className="text-lg sm:text-xl text-black font-bold leading-relaxed">
                 This isn't just what we believe—it's how we build every brand we touch.
               </p>
             </motion.div>

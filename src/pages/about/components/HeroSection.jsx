@@ -69,7 +69,7 @@ const HeroSection = () => {
 
             <div className="relative">
               {/* Main Image Container */}
-              <div className="relative w-full h-64 sm:h-80 md:h-96 lg:h-[500px] xl:h-[600px] overflow-hidden border-2 lg:border-4 border-primary brutalist-shadow flex items-center justify-center bg-concrete-light">
+              <div className="relative w-full h-64 sm:h-80 md:h-96 lg:h-[500px] xl:h-[600px] overflow-hidden border-2 border-black brutalist-shadow flex items-center justify-center bg-concrete-light">
                 <div className="text-center px-4">
                   <div className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-black text-primary/20 mb-2 sm:mb-4">SEMICONDUCTOR</div>
                   <div className="text-lg sm:text-xl md:text-2xl lg:text-3xl font-bold text-primary/30">LABORATORY</div>
@@ -88,7 +88,7 @@ const HeroSection = () => {
 
               {/* Floating Element */}
               <motion.div
-                className="absolute -top-4 -right-4 sm:-top-6 sm:-right-6 lg:-top-8 lg:-right-8 w-12 h-12 sm:w-16 sm:h-16 lg:w-24 lg:h-24 bg-accent border-2 lg:border-4 border-primary"
+                className="absolute -top-4 -right-4 sm:-top-6 sm:-right-6 lg:-top-8 lg:-right-8 w-12 h-12 sm:w-16 sm:h-16 lg:w-24 lg:h-24 bg-accent border-2 border-black"
                 animate={{
                   rotate: [0, 5, -5, 0],
                   scale: [1, 1.05, 1]

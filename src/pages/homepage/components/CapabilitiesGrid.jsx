@@ -88,7 +88,7 @@ const CapabilitiesGrid = () => {
       };
 
   return (
-    <section className="py-12 md:py-20 bg-muted">
+    <section className="py-12 md:py-20" style={{ backgroundColor: '#5fbdff' }}>
       <div className="brutalist-container">
         {/* Header */}
         <motion.div 

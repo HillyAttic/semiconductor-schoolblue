@@ -73,7 +73,7 @@ const ResultsShowcase = ({ beforeAfter, businessMetrics, testimonial }) => {
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
               {businessMetrics?.map((metric, index) => (
                 <div key={index} className="text-center p-6 bg-background border-2 border-concrete brutalist-shadow">
-                  <div className="w-12 h-12 bg-accent border-2 border-accent mx-auto mb-4 flex items-center justify-center">
+                  <div className="w-12 h-12 bg-black border-2 border-accent mx-auto mb-4 flex items-center justify-center">
                     <Icon name={metric?.icon} size={24} color="white" />
                   </div>
                   <div className="text-3xl font-black text-primary mb-2">
@@ -91,14 +91,14 @@ const ResultsShowcase = ({ beforeAfter, businessMetrics, testimonial }) => {
           </div>
 
           {/* Client Testimonial */}
-          <div className="bg-primary text-primary-foreground p-6 sm:p-8 lg:p-12 border-2 lg:border-4 border-primary brutalist-shadow">
+          <div className="bg-[#5FBDFF] text-primary-foreground p-6 sm:p-8 lg:p-12 border-2 border-black brutalist-shadow">
             <div className="max-w-4xl mx-auto text-center">
               <Icon name="Quote" size={32} className="mx-auto mb-4 sm:mb-6 opacity-50" />
               <blockquote className="text-lg sm:text-xl lg:text-2xl font-medium leading-relaxed mb-6 sm:mb-8">
                 "{testimonial?.quote}"
               </blockquote>
               <div className="flex flex-col sm:flex-row items-center justify-center space-y-3 sm:space-y-0 sm:space-x-4">
-                <div className="w-12 h-12 sm:w-14 sm:h-14 lg:w-16 lg:h-16 rounded-full border-2 border-primary-foreground bg-accent flex items-center justify-center">
+                <div className="w-12 h-12 sm:w-14 sm:h-14 lg:w-16 lg:h-16 rounded-full border-2 border-primary-foreground bg-black flex items-center justify-center">
                   <Icon name="User" size={20} className="sm:w-5 sm:h-5 lg:w-6 lg:h-6" color="white" />
                 </div>
                 <div className="text-center sm:text-left">

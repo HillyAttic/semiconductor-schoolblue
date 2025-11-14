@@ -181,8 +181,8 @@ const HeroSection = () => {
                   onClick={openPopup}
                   variant="default" 
                   size="lg"
-                  className="w-full sm:w-auto bg-accent hover:bg-accent text-white font-black px-6 py-3 md:px-8 md:py-4 brutalist-border brutalist-shadow uppercase tracking-wider transition-all duration-300 cursor-pointer text-sm md:text-base"
-                  style={{ pointerEvents: 'auto' }}
+                  className="w-full sm:w-auto text-primary font-black px-6 py-3 md:px-8 md:py-4 brutalist-border brutalist-shadow uppercase tracking-wider transition-all duration-300 cursor-pointer text-sm md:text-base"
+                  style={{ pointerEvents: 'auto', backgroundColor: '#ffffff', borderColor: '#000000' }}
                 >
                   ENROLL NOW
                 </Button>
@@ -196,8 +196,8 @@ const HeroSection = () => {
                   onClick={handleViewWork}
                   variant="outline" 
                   size="lg"
-                  className="w-full sm:w-auto border-2 border-primary text-primary hover:bg-primary hover:text-white font-black px-6 py-3 md:px-8 md:py-4 brutalist-border brutalist-shadow uppercase tracking-wider transition-all duration-300 cursor-pointer text-sm md:text-base"
-                  style={{ pointerEvents: 'auto' }}
+                  className="w-full sm:w-auto border-2 text-primary hover:bg-white font-black px-6 py-3 md:px-8 md:py-4 brutalist-border brutalist-shadow uppercase tracking-wider transition-all duration-300 cursor-pointer text-sm md:text-base"
+                  style={{ pointerEvents: 'auto', borderColor: '#ffffff' }}
                 >
                   VIEW COURSES
                 </Button>
@@ -245,7 +245,7 @@ const HeroSection = () => {
             variants={shouldReduceMotion ? {} : visualVariants}
             animate={shouldReduceMotion ? {} : floatingAnimation}
           >
-            <div className="w-full h-64 md:h-96 brutalist-border brutalist-shadow bg-accent"></div>
+            <div className="w-full h-64 md:h-96 brutalist-border brutalist-shadow" style={{ backgroundColor: '#ffffff' }}></div>
           </motion.div>
         </div>
       </div>

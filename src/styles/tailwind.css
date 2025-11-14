@@ -6,52 +6,52 @@
 @layer base {
   :root {
     /* New Brand Color System */
-    --color-background: #D1BC9C; /* Warm Beige - Background canvas and cards */
+    --color-background: #5fbdff; /* Sky Blue - Background canvas and cards */
     --color-foreground: #000000; /* Black - Text and icons */
     --color-border: #1B1918; /* Charcoal - Secondary text and outlines */
-    --color-input: #D1BC9C; /* Warm Beige inputs */
+    --color-input: #5fbdff; /* Sky Blue inputs */
     --color-ring: #C4A484; /* Light Coffee - Focus rings */
     
     /* Card Colors */
-    --color-card: #D1BC9C; /* Warm Beige */
+    --color-card: #5fbdff; /* Sky Blue */
     --color-card-foreground: #000000; /* Black */
     
     /* Muted Colors */
-    --color-muted: #C89D5B; /* Golden Sand - Secondary accent */
+    --color-muted: #FFFFFF; /* White - Secondary accent */
     --color-muted-foreground: #000000; /* Black - Updated to ensure all text is black */
     
     /* Primary Colors */
     --color-primary: #C4A484; /* Light Coffee - Primary CTA and highlights */
-    --color-primary-foreground: #D1BC9C; /* Warm Beige */
+    --color-primary-foreground: #5fbdff; /* Sky Blue */
     
     /* Secondary Colors */
     --color-secondary: #C87347; /* Burnt Orange - Section header accent */
-    --color-secondary-foreground: #D1BC9C; /* Warm Beige */
+    --color-secondary-foreground: #5fbdff; /* Sky Blue */
     
     /* Accent Colors */
-    --color-accent: #C89D5B; /* Golden Sand - Secondary accent */
+    --color-accent: #FFFFFF; /* White - Secondary accent */
     --color-accent-foreground: #000000; /* Black */
     
     /* Popover Colors */
-    --color-popover: #D1BC9C; /* Warm Beige */
+    --color-popover: #5fbdff; /* Sky Blue */
     --color-popover-foreground: #000000; /* Black */
     
     /* Status Colors */
     --color-success: #C4A484; /* Light Coffee */
-    --color-success-foreground: #D1BC9C; /* Warm Beige */
+    --color-success-foreground: #5fbdff; /* Sky Blue */
     
     --color-warning: #C87347; /* Burnt Orange */
-    --color-warning-foreground: #D1BC9C; /* Warm Beige */
+    --color-warning-foreground: #5fbdff; /* Sky Blue */
     
     --color-error: #C87347; /* Burnt Orange */
-    --color-error-foreground: #D1BC9C; /* Warm Beige */
+    --color-error-foreground: #5fbdff; /* Sky Blue */
     
     --color-destructive: #C87347; /* Burnt Orange */
-    --color-destructive-foreground: #D1BC9C; /* Warm Beige */
+    --color-destructive-foreground: #5fbdff; /* Sky Blue */
     
     /* Brand Specific Colors */
     --color-concrete: #1B1918; /* Charcoal */
-    --color-concrete-light: #C89D5B; /* Golden Sand */
+    --color-concrete-light: #FFFFFF; /* White */
     --color-conversion: #C4A484; /* Light Coffee */
     --color-text-primary: #000000; /* Black */
     --color-text-secondary: #000000; /* Black - Updated to ensure all text is black */
@@ -79,6 +79,7 @@
     font-weight: 400;
     line-height: 1.2; /* Tighter line height for brutalist look */
     color: #000000 !important; /* Ensure body text is pure black */
+    background-color: #5fbdff !important; /* Sky Blue background */
   }
 
   /* Comprehensive text element coverage */
@@ -109,7 +110,7 @@
 
   a:hover {
     color: #000000 !important; /* Stay black on hover */
-    text-decoration: underline; /* Add underline on hover */
+    text-decoration: none; /* Remove underline on hover */
   }
 
   /* Button text enforcement */
@@ -263,7 +264,7 @@
 
   .nav-black a:hover {
     color: #000000 !important;
-    text-decoration: underline;
+    text-decoration: none;
   }
 
   .form-black input, .form-black textarea, .form-black select, .form-black label {

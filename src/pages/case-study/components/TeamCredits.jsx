@@ -17,13 +17,13 @@ const TeamCredits = ({ teamMembers, projectLead }) => {
 
           {/* Project Lead */}
           <div className="mb-12 lg:mb-16">
-            <div className="bg-accent text-accent-foreground p-6 lg:p-8 xl:p-12 border-2 lg:border-4 border-accent brutalist-shadow">
+            <div className="bg-[#5FBDFF] text-accent-foreground p-6 lg:p-8 xl:p-12 border-2 border-black brutalist-shadow">
               <div className="flex flex-col lg:flex-row items-center lg:items-start space-y-4 lg:space-y-0 lg:space-x-6 xl:space-x-8">
                 <div className="relative">
                   <div className="w-20 h-20 lg:w-28 lg:h-28 xl:w-32 xl:h-32 border-2 lg:border-4 border-accent-foreground flex items-center justify-center">
                     <Icon name="User" size={32} className="lg:w-10 lg:h-10 xl:w-12 xl:h-12" color="white" />
                   </div>
-                  <div className="absolute -bottom-1 -right-1 lg:-bottom-2 lg:-right-2 bg-transparent text-accent px-1.5 py-0.5 lg:px-2 lg:py-1 text-xs font-bold">
+                  <div className="absolute -bottom-1 -right-1 lg:-bottom-2 lg:-right-2 bg-[#5FBDFF] border border-black text-accent px-1.5 py-0.5 lg:px-2 lg:py-1 text-xs font-bold">
                     LEAD
                   </div>
                 </div>
@@ -38,7 +38,7 @@ const TeamCredits = ({ teamMembers, projectLead }) => {
                     {projectLead?.skills?.map((skill, index) => (
                       <span
                         key={index}
-                        className="px-2 lg:px-3 py-1 bg-transparent text-accent text-xs lg:text-sm font-semibold border border-accent"
+                        className="px-2 lg:px-3 py-1 bg-transparent text-accent text-xs lg:text-sm font-semibold border border-black"
                       >
                         {skill}
                       </span>
@@ -52,13 +52,13 @@ const TeamCredits = ({ teamMembers, projectLead }) => {
           {/* Team Members Grid */}
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {teamMembers?.map((member, index) => (
-              <div key={index} className="bg-background border-2 border-concrete p-6 brutalist-shadow hover:shadow-none transition-shadow duration-300">
+              <div key={index} className="bg-background border-2 border-concrete p-6 brutalist-shadow hover:border-white hover:shadow-none transition-shadow duration-300">
                 <div className="text-center">
                   <div className="relative inline-block mb-4">
                     <div className="w-24 h-24 border-2 border-concrete flex items-center justify-center">
                       <Icon name="User" size={32} className="text-concrete-dark" />
                     </div>
-                    <div className="absolute -bottom-1 -right-1 bg-primary text-primary-foreground p-1">
+                    <div className="absolute -bottom-1 -right-1 bg-[#5FBDFF] border border-black text-primary-foreground p-1">
                       <Icon name={member?.roleIcon} size={16} />
                     </div>
                   </div>
@@ -74,7 +74,7 @@ const TeamCredits = ({ teamMembers, projectLead }) => {
                     {member?.skills?.map((skill, idx) => (
                       <span
                         key={idx}
-                        className="px-2 py-1 bg-concrete-light text-xs font-medium text-primary border border-concrete"
+                        className="px-2 py-1 bg-[#5FBDFF] text-xs font-medium text-primary border border-concrete"
                       >
                         {skill}
                       </span>
@@ -83,7 +83,7 @@ const TeamCredits = ({ teamMembers, projectLead }) => {
 
                   {/* Contact */}
                   {member?.contact && (
-                    <div className="mt-4 pt-4 border-t border-concrete-light">
+                    <div className="mt-4 pt-4 border-t border-black">
                       <div className="flex justify-center space-x-3">
                         {member?.contact?.linkedin && (
                           <a
@@ -122,7 +122,7 @@ const TeamCredits = ({ teamMembers, projectLead }) => {
 
           {/* Collaboration Note */}
           <div className="mt-16 text-center">
-            <div className="inline-block p-6 bg-concrete-light border-2 border-concrete">
+            <div className="inline-block p-6 bg-[#5FBDFF] border-2 border-black">
               <Icon name="Users" size={32} className="mx-auto mb-4 text-accent" />
               <h4 className="font-bold text-primary mb-2">Interested in Mentoring or Partnering on Labs?</h4>
               <p className="text-sm text-muted-foreground mb-4">
@@ -130,7 +130,7 @@ const TeamCredits = ({ teamMembers, projectLead }) => {
               </p>
               <a
                 href="/contact"
-                className="inline-flex items-center space-x-2 px-4 py-2 bg-accent text-accent-foreground font-semibold border-2 border-accent hover:bg-accent/90 transition-colors duration-300"
+                className="inline-flex items-center space-x-2 px-4 py-2 bg-accent text-accent-foreground font-semibold border-2 border-black hover:bg-accent/90 transition-colors duration-300"
               >
                 <span>Get in Touch</span>
                 <Icon name="ArrowRight" size={16} />

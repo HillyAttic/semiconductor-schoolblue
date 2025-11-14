@@ -6,7 +6,7 @@ import Icon from '../../../components/AppIcon';
 
 const ProcessCTA = () => {
   return (
-    <section className="py-20 bg-primary text-primary-foreground">
+    <section className="py-20 text-primary-foreground" style={{ backgroundColor: '#5fbdff' }}>
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -30,7 +30,7 @@ const ProcessCTA = () => {
             <Button
               asChild
               variant="default"
-              className="bg-accent hover:bg-accent/90 text-accent-foreground font-bold border-2 border-accent brutalist-shadow hover:shadow-none transition-all duration-300 px-8 py-4 text-lg"
+              className="bg-white hover:bg-accent/90 text-accent-foreground font-bold border-2 border-accent brutalist-shadow hover:shadow-none transition-all duration-300 px-8 py-4 text-lg"
             >
               <Link to="/contact">
                 Start Learning

@@ -35,7 +35,7 @@ const ServiceHero = () => {
             <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 mb-6 sm:mb-8">
               <Button
                 variant="default"
-                className="bg-conversion hover:bg-conversion/90 text-white font-bold border-2 border-conversion w-full sm:w-auto"
+                className="bg-white hover:bg-white text-white font-bold border-2 border-black w-full sm:w-auto"
                 iconName="MessageCircle"
                 iconPosition="left"
               >
@@ -77,27 +77,12 @@ const ServiceHero = () => {
           >
             <div className="relative">
               {/* Main Block */}
-              <div className="w-full h-48 sm:h-64 lg:h-96 bg-primary border-2 border-primary relative overflow-hidden">
-                <div className="absolute inset-2 sm:inset-4 bg-accent border-2 border-primary flex items-center justify-center">
+              <div className="w-full h-48 sm:h-64 lg:h-96 bg-white border-2 border-black relative overflow-hidden brutalist-shadow">
+                <div className="absolute inset-2 sm:inset-4 bg-white flex items-center justify-center">
                   <Icon name="Layers" size={32} className="sm:w-16 sm:h-16 lg:w-20 lg:h-20" color="#FFFFFF" />
                 </div>
 
-                {/* Floating Elements */}
-                <motion.div
-                  animate={{ y: [-10, 10, -10] }}
-                  transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-                  className="absolute -top-2 -right-2 sm:-top-4 sm:-right-4 w-8 h-8 sm:w-16 sm:h-16 bg-conversion border-2 border-primary flex items-center justify-center"
-                >
-                  <Icon name="Zap" size={12} className="sm:w-6 sm:h-6" color="#FFFFFF" />
-                </motion.div>
 
-                <motion.div
-                  animate={{ y: [10, -10, 10] }}
-                  transition={{ duration: 3, repeat: Infinity, ease: "easeInOut", delay: 1 }}
-                  className="absolute -bottom-2 -left-2 sm:-bottom-4 sm:-left-4 w-6 h-6 sm:w-12 sm:h-12 bg-background border-2 border-primary flex items-center justify-center"
-                >
-                  <Icon name="Target" size={8} className="sm:w-4 sm:h-4" color="#1A1A1A" />
-                </motion.div>
               </div>
 
               {/* Shadow */}

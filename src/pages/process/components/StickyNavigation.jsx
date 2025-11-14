@@ -77,7 +77,7 @@ const StickyNavigation = () => {
               <button
                 key={item?.id}
                 onClick={() => scrollToStep(index)}
-                className={`relative px-4 py-3 text-sm font-semibold transition-all duration-300 group ${
+                className={`relative px-4 py-3 text-sm font-semibold transition-all duration-300 group no-underline ${
                   activeStep === index
                     ? 'text-primary' :'text-muted-foreground hover:text-primary'
                 }`}

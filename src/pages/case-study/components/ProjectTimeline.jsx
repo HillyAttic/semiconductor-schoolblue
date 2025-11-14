@@ -19,7 +19,7 @@ const ProjectTimeline = ({ timeline }) => {
                 <div key={index} className="relative flex items-start space-x-4 sm:space-x-6 lg:space-x-8">
                   {/* Timeline Dot */}
                   <div className="relative z-10 flex-shrink-0">
-                    <div className="w-12 h-12 sm:w-14 sm:h-14 lg:w-16 lg:h-16 bg-accent border-2 sm:border-4 border-accent flex items-center justify-center brutalist-shadow">
+                    <div className="w-12 h-12 sm:w-14 sm:h-14 lg:w-16 lg:h-16 bg-black border-2 sm:border-4 border-accent flex items-center justify-center brutalist-shadow">
                       <Icon name={phase?.icon} size={16} className="sm:w-5 sm:h-5 lg:w-6 lg:h-6" color="white" />
                     </div>
                   </div>
@@ -49,7 +49,7 @@ const ProjectTimeline = ({ timeline }) => {
                           {phase?.deliverables?.map((deliverable, idx) => (
                             <span
                               key={idx}
-                              className="px-2 py-1 bg-concrete-light text-xs font-medium text-primary border border-concrete"
+                              className="px-2 py-1 bg-[#5FBDFF] text-xs font-medium text-primary border border-concrete"
                             >
                               {deliverable}
                             </span>
@@ -59,7 +59,7 @@ const ProjectTimeline = ({ timeline }) => {
 
                       {/* Team Members */}
                       {phase?.teamMembers && (
-                        <div className="mt-4 pt-4 border-t border-concrete-light">
+                        <div className="mt-4 pt-4 border-t border-black">
                           <h4 className="font-semibold text-primary text-sm uppercase tracking-wide mb-2">
                             Team
                           </h4>

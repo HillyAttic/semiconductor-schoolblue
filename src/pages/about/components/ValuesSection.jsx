@@ -95,7 +95,7 @@ const ValuesSection = () => {
               <div className="bg-card border-2 border-concrete p-8 h-full hover:border-accent transition-all duration-300 hover:transform hover:-translate-y-1">
                 {/* Icon */}
                 <div className="mb-6">
-                  <div className="w-16 h-16 bg-accent border-2 border-primary flex items-center justify-center group-hover:bg-primary group-hover:border-accent transition-colors duration-300">
+                  <div className="w-16 h-16 bg-accent border-2 border-black flex items-center justify-center group-hover:border-accent transition-colors duration-300">
                     <Icon 
                       name={value?.icon} 
                       size={28} 
@@ -131,7 +131,7 @@ const ValuesSection = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
-          className="bg-concrete-light border-2 border-concrete p-12"
+          className="bg-[#5FBDFF] border-2 border-concrete p-12"
         >
           <div className="text-center mb-12">
             <h3 className="text-3xl lg:text-4xl font-black text-primary mb-6 leading-tight">
@@ -172,18 +172,18 @@ const ValuesSection = () => {
           transition={{ duration: 0.8 }}
           className="mt-20 text-center"
         >
-          <div className="bg-primary p-12 border-4 border-primary brutalist-shadow">
-            <h3 className="text-3xl lg:text-4xl font-black text-white mb-6 leading-tight">
+          <div className="bg-[#5FBDFF] p-12">
+            <h3 className="text-3xl lg:text-4xl font-black text-black mb-6 leading-tight">
               Ready to Begin?
             </h3>
-            <p className="text-lg text-white mb-8 max-w-2xl mx-auto leading-relaxed">
+            <p className="text-lg text-black mb-8 max-w-2xl mx-auto leading-relaxed">
               Join a mentor-guided path that makes semiconductors visible, practical, and industry-ready —
               from sand to silicon chip.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <motion.a
                 href="/services"
-                className="inline-flex items-center justify-center px-8 py-4 bg-accent hover:bg-accent/90 text-white font-bold border-2 border-accent transition-colors duration-300"
+                className="inline-flex items-center justify-center px-8 py-4 bg-accent hover:bg-accent/90 text-white font-bold border-2 border-black transition-colors duration-300"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
               >

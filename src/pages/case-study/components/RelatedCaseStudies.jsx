@@ -21,10 +21,10 @@ const RelatedCaseStudies = ({ relatedStudies }) => {
               <Link
                 key={index}
                 to={`/case-study/${study?.slug}`}
-                className="group block bg-card border-2 border-concrete hover:border-accent transition-all duration-300 brutalist-shadow hover:shadow-none"
+                className="group block bg-card border-2 border-concrete hover:border-white no-underline transition-all duration-300 brutalist-shadow hover:shadow-none"
               >
                 {/* Image Placeholder */}
-                <div className="aspect-video bg-concrete-light flex items-center justify-center">
+                <div className="aspect-video bg-white flex items-center justify-center">
                   <div className="text-center">
                     <Icon name="Folder" size={32} className="text-concrete-dark mx-auto mb-2" />
                     <div className="text-concrete-dark text-sm">Case Study</div>
@@ -34,7 +34,7 @@ const RelatedCaseStudies = ({ relatedStudies }) => {
                 {/* Content */}
                 <div className="p-6">
                   <div className="flex items-center justify-between mb-3">
-                    <span className="px-2 py-1 bg-accent text-accent-foreground text-xs font-bold border border-accent">
+                    <span className="px-2 py-1 bg-white text-accent-foreground text-xs font-bold border border-accent">
                       {study?.category}
                     </span>
                     <span className="text-xs text-muted-foreground font-medium">
@@ -42,7 +42,7 @@ const RelatedCaseStudies = ({ relatedStudies }) => {
                     </span>
                   </div>
 
-                  <h3 className="font-bold text-primary mb-2 group-hover:text-accent transition-colors duration-300">
+                  <h3 className="font-bold text-primary mb-2 group-hover:text-accent transition-colors duration-300 no-underline">
                     {study?.title}
                   </h3>
 
@@ -71,7 +71,7 @@ const RelatedCaseStudies = ({ relatedStudies }) => {
           <div className="text-center mt-12">
             <Link
               to="/case-study"
-              className="inline-flex items-center space-x-3 px-8 py-4 bg-primary text-primary-foreground font-bold border-2 border-primary hover:bg-primary/90 transition-colors duration-300 brutalist-shadow"
+              className="inline-flex items-center space-x-3 px-8 py-4 bg-white text-primary-foreground font-bold border-2 border-black hover:bg-primary/90 transition-colors duration-300 brutalist-shadow"
             >
               <span>View All Programs</span>
               <Icon name="ArrowRight" size={20} />
