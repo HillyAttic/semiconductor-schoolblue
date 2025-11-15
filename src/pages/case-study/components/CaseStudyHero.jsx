@@ -59,8 +59,8 @@ const CaseStudyHero = ({ caseStudy, onNavigate }) => {
             </div>
 
             {/* Client Info */}
-            <div className="flex items-center space-x-4 p-4 bg-concrete-light border-2 border-concrete">
-              <div className="w-12 h-12 bg-accent border-2 border-accent flex items-center justify-center">
+            <div className="flex items-center space-x-4 p-4 bg-[#5FBDFF] border-2 border-concrete">
+              <div className="w-12 h-12 bg-black border-2 border-accent flex items-center justify-center">
                 <Icon name="Building" size={24} color="white" />
               </div>
               <div>

@@ -115,16 +115,16 @@ const Header = () => {
 
           {/* Mobile Navigation */}
           <div className={`lg:hidden transition-all duration-300 ${
-            isMobileMenuOpen 
+            isMobileMenuOpen
               ? 'max-h-screen opacity-100' :'max-h-0 opacity-0 overflow-hidden'
           }`}>
-            <nav className="px-6 py-4 bg-card border-t-2 border-concrete">
+            <nav className="px-6 py-4 bg-card border-t-2 border-black">
               {navigationItems?.map((item) => (
                 <Link
                   key={item?.path}
                   to={item?.path}
                   onClick={closeMobileMenu}
-                  className={`flex items-center space-x-3 px-4 py-3 text-base font-medium transition-colors duration-300 border-b border-concrete-light last:border-b-0 ${
+                  className={`flex items-center space-x-3 px-4 py-3 text-base font-medium transition-colors duration-300 border-b border-black last:border-b-0 ${
                     isActivePath(item?.path)
                       ? 'bg-accent text-accent-foreground'
                       : 'text-card-foreground hover:bg-concrete-light'
@@ -134,10 +134,10 @@ const Header = () => {
                   <span>{item?.name}</span>
                 </Link>
               ))}
-              
-              <div className="pt-4 mt-4 border-t border-concrete-light">
-                <Button 
-                  variant="default" 
+
+              <div className="pt-4 mt-4 border-t border-black">
+                <Button
+                  variant="default"
                   fullWidth
                   onClick={handleBriefPopupOpen}
                   className="text-primary font-bold border-2"

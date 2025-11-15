@@ -129,7 +129,7 @@ const ServiceCard = ({ service, isExpanded, onToggle }) => {
                         {service?.industries?.map((industry, index) => (
                           <span
                             key={index}
-                            className="text-xs text-primary px-2 py-1 font-medium"
+                            className="text-xs text-primary px-2 py-1 font-medium border border-black"
                             style={{ backgroundColor: '#ffffff' }}
                           >
                             {industry}

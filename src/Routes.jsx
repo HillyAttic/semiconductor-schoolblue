@@ -1,6 +1,8 @@
 import React from "react";
 import { BrowserRouter, Routes as RouterRoutes, Route } from "react-router-dom";
 import ScrollToTop from "./components/ScrollToTop";
+import ScrollTopButton from "./components/ScrollTopButton";
+import WhatsAppButton from "./components/WhatsAppButton";
 import ErrorBoundary from "./components/ErrorBoundary";
 import NotFound from "./pages/NotFound";
 import ServicesPage from './pages/services';
@@ -17,6 +19,8 @@ const Routes = () => {
     <BrowserRouter>
       <ErrorBoundary>
       <ScrollToTop />
+      <ScrollTopButton />
+      <WhatsAppButton />
       <RouterRoutes>
         {/* Define your route here */}
         <Route path="/" element={<Homepage />} />

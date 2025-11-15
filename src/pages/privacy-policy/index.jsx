@@ -58,7 +58,7 @@ const PrivacyPolicy = () => {
                 {/* Introduction */}
                 <div>
                   <div className="flex items-center space-x-3 mb-6">
-                    <div className="w-8 h-8 bg-accent border-2 border-accent flex items-center justify-center">
+                    <div className="w-8 h-8 bg-accent border-2 border-black flex items-center justify-center">
                       <Icon name="Info" size={16} className="text-white" />
                     </div>
                     <h2 className="text-2xl md:text-3xl font-black text-primary">1. Introduction</h2>
@@ -77,7 +77,7 @@ const PrivacyPolicy = () => {
                 {/* Information We Collect */}
                 <div>
                   <div className="flex items-center space-x-3 mb-6">
-                    <div className="w-8 h-8 bg-accent border-2 border-accent flex items-center justify-center">
+                    <div className="w-8 h-8 bg-accent border-2 border-black flex items-center justify-center">
                       <Icon name="Database" size={16} className="text-white" />
                     </div>
                     <h2 className="text-2xl md:text-3xl font-black text-primary">2. Information We Collect</h2>
@@ -102,7 +102,7 @@ const PrivacyPolicy = () => {
                 {/* How We Use Your Information */}
                 <div>
                   <div className="flex items-center space-x-3 mb-6">
-                    <div className="w-8 h-8 bg-accent border-2 border-accent flex items-center justify-center">
+                    <div className="w-8 h-8 bg-accent border-2 border-black flex items-center justify-center">
                       <Icon name="Target" size={16} className="text-white" />
                     </div>
                     <h2 className="text-2xl md:text-3xl font-black text-primary">3. How We Use Your Information</h2>
@@ -124,7 +124,7 @@ const PrivacyPolicy = () => {
                 {/* Data Storage and Security */}
                 <div>
                   <div className="flex items-center space-x-3 mb-6">
-                    <div className="w-8 h-8 bg-accent border-2 border-accent flex items-center justify-center">
+                    <div className="w-8 h-8 bg-accent border-2 border-black flex items-center justify-center">
                       <Icon name="Shield" size={16} className="text-white" />
                     </div>
                     <h2 className="text-2xl md:text-3xl font-black text-primary">4. Data Storage and Security</h2>
@@ -149,7 +149,7 @@ const PrivacyPolicy = () => {
                 {/* Cookies and Analytics */}
                 <div>
                   <div className="flex items-center space-x-3 mb-6">
-                    <div className="w-8 h-8 bg-accent border-2 border-accent flex items-center justify-center">
+                    <div className="w-8 h-8 bg-accent border-2 border-black flex items-center justify-center">
                       <Icon name="Cookie" size={16} className="text-white" />
                     </div>
                     <h2 className="text-2xl md:text-3xl font-black text-primary">5. Cookies and Analytics</h2>
@@ -167,7 +167,7 @@ const PrivacyPolicy = () => {
                 {/* Third-Party Services */}
                 <div>
                   <div className="flex items-center space-x-3 mb-6">
-                    <div className="w-8 h-8 bg-accent border-2 border-accent flex items-center justify-center">
+                    <div className="w-8 h-8 bg-accent border-2 border-black flex items-center justify-center">
                       <Icon name="Users" size={16} className="text-white" />
                     </div>
                     <h2 className="text-2xl md:text-3xl font-black text-primary">6. Third-Party Services</h2>
@@ -184,7 +184,7 @@ const PrivacyPolicy = () => {
                 {/* Your Rights */}
                 <div>
                   <div className="flex items-center space-x-3 mb-6">
-                    <div className="w-8 h-8 bg-accent border-2 border-accent flex items-center justify-center">
+                    <div className="w-8 h-8 bg-accent border-2 border-black flex items-center justify-center">
                       <Icon name="UserCheck" size={16} className="text-white" />
                     </div>
                     <h2 className="text-2xl md:text-3xl font-black text-primary">7. Your Rights</h2>
@@ -205,7 +205,7 @@ const PrivacyPolicy = () => {
                 {/* Data Retention */}
                 <div>
                   <div className="flex items-center space-x-3 mb-6">
-                    <div className="w-8 h-8 bg-accent border-2 border-accent flex items-center justify-center">
+                    <div className="w-8 h-8 bg-accent border-2 border-black flex items-center justify-center">
                       <Icon name="Clock" size={16} className="text-white" />
                     </div>
                     <h2 className="text-2xl md:text-3xl font-black text-primary">8. Data Retention</h2>
@@ -220,7 +220,7 @@ const PrivacyPolicy = () => {
                 {/* Updates to This Policy */}
                 <div>
                   <div className="flex items-center space-x-3 mb-6">
-                    <div className="w-8 h-8 bg-accent border-2 border-accent flex items-center justify-center">
+                    <div className="w-8 h-8 bg-accent border-2 border-black flex items-center justify-center">
                       <Icon name="FileText" size={16} className="text-white" />
                     </div>
                     <h2 className="text-2xl md:text-3xl font-black text-primary">9. Updates to This Policy</h2>
@@ -236,7 +236,7 @@ const PrivacyPolicy = () => {
                 {/* Contact Us */}
                 <div>
                   <div className="flex items-center space-x-3 mb-6">
-                    <div className="w-8 h-8 bg-accent border-2 border-accent flex items-center justify-center">
+                    <div className="w-8 h-8 bg-accent border-2 border-black flex items-center justify-center">
                       <Icon name="Mail" size={16} className="text-white" />
                     </div>
                     <h2 className="text-2xl md:text-3xl font-black text-primary">10. Contact Us</h2>

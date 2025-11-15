@@ -164,7 +164,7 @@ We don't just teach you; we prepare you to contribute to the semiconductor revol
                 <div className="mb-6">
                   <div className="flex items-center space-x-4 mb-4">
                     <div className={`w-12 h-12 ${step?.color} border-2 border-black flex items-center justify-center`}>
-                      <Icon name={step?.icon} size={24} className="text-black" />
+                      <Icon name={step?.icon} size={24} className="text-white" />
                     </div>
                     <div>
                       <span className="text-sm font-bold text-muted-foreground uppercase tracking-wider">

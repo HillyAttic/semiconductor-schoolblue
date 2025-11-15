@@ -58,7 +58,7 @@ const TermsConditions = () => {
                 {/* Introduction */}
                 <div>
                   <div className="flex items-center space-x-2 sm:space-x-3 mb-4 sm:mb-6">
-                    <div className="w-6 h-6 sm:w-8 sm:h-8 bg-accent border-2 border-accent flex items-center justify-center">
+                    <div className="w-6 h-6 sm:w-8 sm:h-8 bg-accent border-2 border-black flex items-center justify-center">
                       <Icon name="Info" size={12} className="sm:w-4 sm:h-4 text-white" />
                     </div>
                     <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-primary">1. Introduction</h2>
@@ -73,7 +73,7 @@ const TermsConditions = () => {
                 {/* Use of the Website */}
                 <div>
                   <div className="flex items-center space-x-2 sm:space-x-3 mb-4 sm:mb-6">
-                    <div className="w-6 h-6 sm:w-8 sm:h-8 bg-accent border-2 border-accent flex items-center justify-center">
+                    <div className="w-6 h-6 sm:w-8 sm:h-8 bg-accent border-2 border-black flex items-center justify-center">
                       <Icon name="Monitor" size={12} className="sm:w-4 sm:h-4 text-white" />
                     </div>
                     <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-primary">2. Use of the Website</h2>
@@ -92,7 +92,7 @@ const TermsConditions = () => {
                 {/* Account Registration and Submissions */}
                 <div>
                   <div className="flex items-center space-x-2 sm:space-x-3 mb-4 sm:mb-6">
-                    <div className="w-6 h-6 sm:w-8 sm:h-8 bg-accent border-2 border-accent flex items-center justify-center">
+                    <div className="w-6 h-6 sm:w-8 sm:h-8 bg-accent border-2 border-black flex items-center justify-center">
                       <Icon name="UserPlus" size={12} className="sm:w-4 sm:h-4 text-white" />
                     </div>
                     <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-primary">3. Account Registration and Submissions</h2>
@@ -111,7 +111,7 @@ const TermsConditions = () => {
                 {/* Intellectual Property Rights */}
                 <div>
                   <div className="flex items-center space-x-2 sm:space-x-3 mb-4 sm:mb-6">
-                    <div className="w-6 h-6 sm:w-8 sm:h-8 bg-accent border-2 border-accent flex items-center justify-center">
+                    <div className="w-6 h-6 sm:w-8 sm:h-8 bg-accent border-2 border-black flex items-center justify-center">
                       <Icon name="Copyright" size={12} className="sm:w-4 sm:h-4 text-white" />
                     </div>
                     <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-primary">4. Intellectual Property Rights</h2>
@@ -129,7 +129,7 @@ const TermsConditions = () => {
                 {/* Lead Forms and Data Handling */}
                 <div>
                   <div className="flex items-center space-x-2 sm:space-x-3 mb-4 sm:mb-6">
-                    <div className="w-6 h-6 sm:w-8 sm:h-8 bg-accent border-2 border-accent flex items-center justify-center">
+                    <div className="w-6 h-6 sm:w-8 sm:h-8 bg-accent border-2 border-black flex items-center justify-center">
                       <Icon name="Database" size={12} className="sm:w-4 sm:h-4 text-white" />
                     </div>
                     <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-primary">5. Lead Forms and Data Handling</h2>
@@ -149,7 +149,7 @@ const TermsConditions = () => {
                 {/* Third-Party Links */}
                 <div>
                   <div className="flex items-center space-x-2 sm:space-x-3 mb-4 sm:mb-6">
-                    <div className="w-6 h-6 sm:w-8 sm:h-8 bg-accent border-2 border-accent flex items-center justify-center">
+                    <div className="w-6 h-6 sm:w-8 sm:h-8 bg-accent border-2 border-black flex items-center justify-center">
                       <Icon name="ExternalLink" size={12} className="sm:w-4 sm:h-4 text-white" />
                     </div>
                     <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-primary">6. Third-Party Links</h2>
@@ -164,7 +164,7 @@ const TermsConditions = () => {
                 {/* Limitation of Liability */}
                 <div>
                   <div className="flex items-center space-x-2 sm:space-x-3 mb-4 sm:mb-6">
-                    <div className="w-6 h-6 sm:w-8 sm:h-8 bg-accent border-2 border-accent flex items-center justify-center">
+                    <div className="w-6 h-6 sm:w-8 sm:h-8 bg-accent border-2 border-black flex items-center justify-center">
                       <Icon name="Shield" size={12} className="sm:w-4 sm:h-4 text-white" />
                     </div>
                     <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-primary">7. Limitation of Liability</h2>
@@ -182,7 +182,7 @@ const TermsConditions = () => {
                 {/* Disclaimer */}
                 <div>
                   <div className="flex items-center space-x-2 sm:space-x-3 mb-4 sm:mb-6">
-                    <div className="w-6 h-6 sm:w-8 sm:h-8 bg-accent border-2 border-accent flex items-center justify-center">
+                    <div className="w-6 h-6 sm:w-8 sm:h-8 bg-accent border-2 border-black flex items-center justify-center">
                       <Icon name="AlertTriangle" size={12} className="sm:w-4 sm:h-4 text-white" />
                     </div>
                     <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-primary">8. Disclaimer</h2>
@@ -200,7 +200,7 @@ const TermsConditions = () => {
                 {/* Changes to the Terms */}
                 <div>
                   <div className="flex items-center space-x-2 sm:space-x-3 mb-4 sm:mb-6">
-                    <div className="w-6 h-6 sm:w-8 sm:h-8 bg-accent border-2 border-accent flex items-center justify-center">
+                    <div className="w-6 h-6 sm:w-8 sm:h-8 bg-accent border-2 border-black flex items-center justify-center">
                       <Icon name="FileText" size={12} className="sm:w-4 sm:h-4 text-white" />
                     </div>
                     <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-primary">9. Changes to the Terms</h2>
@@ -215,7 +215,7 @@ const TermsConditions = () => {
                 {/* Governing Law */}
                 <div>
                   <div className="flex items-center space-x-2 sm:space-x-3 mb-4 sm:mb-6">
-                    <div className="w-6 h-6 sm:w-8 sm:h-8 bg-accent border-2 border-accent flex items-center justify-center">
+                    <div className="w-6 h-6 sm:w-8 sm:h-8 bg-accent border-2 border-black flex items-center justify-center">
                       <Icon name="Scale" size={12} className="sm:w-4 sm:h-4 text-white" />
                     </div>
                     <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-primary">10. Governing Law</h2>
@@ -230,7 +230,7 @@ const TermsConditions = () => {
                 {/* Contact Us */}
                 <div>
                   <div className="flex items-center space-x-2 sm:space-x-3 mb-4 sm:mb-6">
-                    <div className="w-6 h-6 sm:w-8 sm:h-8 bg-accent border-2 border-accent flex items-center justify-center">
+                    <div className="w-6 h-6 sm:w-8 sm:h-8 bg-accent border-2 border-black flex items-center justify-center">
                       <Icon name="Mail" size={12} className="sm:w-4 sm:h-4 text-white" />
                     </div>
                     <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-primary">11. Contact Us</h2>

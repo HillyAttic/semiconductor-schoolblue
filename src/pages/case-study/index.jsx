@@ -593,7 +593,7 @@ const CaseStudyPage = () => {
                   </Button>
                   <Button
                     variant="outline"
-                    className="border-2 border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary"
+                    className="border-2 border-primary-foreground text-primary-foreground hover:bg-white hover:text-primary"
                     iconName="Phone"
                     iconPosition="left">
                     Schedule a Call

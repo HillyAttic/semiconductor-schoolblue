@@ -83,11 +83,11 @@ const StickyNavigation = () => {
                 }`}
               >
                 <div className="flex items-center space-x-2">
-                  <Icon 
-                    name={item?.icon} 
-                    size={16} 
+                  <Icon
+                    name={item?.icon}
+                    size={16}
                     className={`transition-colors duration-300 ${
-                      activeStep === index ? 'text-accent' : 'text-muted-foreground'
+                      activeStep === index ? 'text-white' : 'text-white'
                     }`}
                   />
                   <div className="text-left hidden sm:block">

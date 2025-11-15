@@ -41,7 +41,7 @@ const ProcessCTA = () => {
             <Button
               asChild
               variant="outline"
-              className="border-2 border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary font-bold px-8 py-4 text-lg"
+              className="border-2 border-primary-foreground text-primary-foreground hover:bg-white hover:text-primary font-bold px-8 py-4 text-lg"
             >
               <Link to="/about">
                 Learn More

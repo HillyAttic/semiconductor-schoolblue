@@ -34,7 +34,7 @@ const RelatedCaseStudies = ({ relatedStudies }) => {
                 {/* Content */}
                 <div className="p-6">
                   <div className="flex items-center justify-between mb-3">
-                    <span className="px-2 py-1 bg-white text-accent-foreground text-xs font-bold border border-accent">
+                    <span className="px-2 py-1 bg-white text-accent-foreground text-xs font-bold border border-black">
                       {study?.category}
                     </span>
                     <span className="text-xs text-muted-foreground font-medium">
@@ -71,7 +71,7 @@ const RelatedCaseStudies = ({ relatedStudies }) => {
           <div className="text-center mt-12">
             <Link
               to="/case-study"
-              className="inline-flex items-center space-x-3 px-8 py-4 bg-white text-primary-foreground font-bold border-2 border-black hover:bg-primary/90 transition-colors duration-300 brutalist-shadow"
+              className="inline-flex items-center space-x-3 px-8 py-4 bg-white text-primary-foreground font-bold border-2 border-black hover:bg-white transition-colors duration-300 brutalist-shadow"
             >
               <span>View All Programs</span>
               <Icon name="ArrowRight" size={20} />

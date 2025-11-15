@@ -10,22 +10,22 @@
     --color-foreground: #000000; /* Black - Text and icons */
     --color-border: #1B1918; /* Charcoal - Secondary text and outlines */
     --color-input: #5fbdff; /* Sky Blue inputs */
-    --color-ring: #C4A484; /* Light Coffee - Focus rings */
-    
+    --color-ring: #5fbdff; /* Updated to match background - Focus rings */
+
     /* Card Colors */
     --color-card: #5fbdff; /* Sky Blue */
     --color-card-foreground: #000000; /* Black */
-    
+
     /* Muted Colors */
     --color-muted: #FFFFFF; /* White - Secondary accent */
     --color-muted-foreground: #000000; /* Black - Updated to ensure all text is black */
-    
+
     /* Primary Colors */
-    --color-primary: #C4A484; /* Light Coffee - Primary CTA and highlights */
+    --color-primary: #5fbdff; /* Updated to match background - Primary CTA and highlights */
     --color-primary-foreground: #5fbdff; /* Sky Blue */
-    
+
     /* Secondary Colors */
-    --color-secondary: #C87347; /* Burnt Orange - Section header accent */
+    --color-secondary: #5fbdff; /* Updated to match background - Section header accent */
     --color-secondary-foreground: #5fbdff; /* Sky Blue */
     
     /* Accent Colors */
@@ -37,22 +37,22 @@
     --color-popover-foreground: #000000; /* Black */
     
     /* Status Colors */
-    --color-success: #C4A484; /* Light Coffee */
+    --color-success: #5fbdff; /* Updated to match background */
     --color-success-foreground: #5fbdff; /* Sky Blue */
-    
-    --color-warning: #C87347; /* Burnt Orange */
+
+    --color-warning: #5fbdff; /* Updated to match background */
     --color-warning-foreground: #5fbdff; /* Sky Blue */
-    
-    --color-error: #C87347; /* Burnt Orange */
+
+    --color-error: #5fbdff; /* Updated to match background */
     --color-error-foreground: #5fbdff; /* Sky Blue */
-    
-    --color-destructive: #C87347; /* Burnt Orange */
+
+    --color-destructive: #5fbdff; /* Updated to match background */
     --color-destructive-foreground: #5fbdff; /* Sky Blue */
-    
+
     /* Brand Specific Colors */
     --color-concrete: #1B1918; /* Charcoal */
     --color-concrete-light: #FFFFFF; /* White */
-    --color-conversion: #C4A484; /* Light Coffee */
+    --color-conversion: #5fbdff; /* Updated to match background */
     --color-text-primary: #000000; /* Black */
     --color-text-secondary: #000000; /* Black - Updated to ensure all text is black */
   }

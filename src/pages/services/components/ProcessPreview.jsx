@@ -106,7 +106,7 @@ const ProcessPreview = () => {
           >
             <div className="flex items-center space-x-3 sm:space-x-4 mb-4 sm:mb-6">
               <div className="w-12 h-12 sm:w-16 sm:h-16 border-2 flex items-center justify-center rotate-12" style={{ backgroundColor: '#000000', borderColor: '#FFFFFF' }}>
-                <Icon name={processSteps?.[activeStep]?.icon} size={24} className="sm:w-8 sm:h-8 text-black" color="#000000" />
+                <Icon name={processSteps?.[activeStep]?.icon} size={24} className="sm:w-8 sm:h-8 text-white" color="#FFFFFF" />
               </div>
               <div>
                 <h3 className="text-lg sm:text-2xl font-black text-primary">

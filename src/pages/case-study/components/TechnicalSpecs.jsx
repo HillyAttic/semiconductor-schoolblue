@@ -126,7 +126,7 @@ const TechnicalSpecs = ({ specifications, challenges }) => {
               ))}
 
               {/* Performance Metrics */}
-              <div className="p-6 bg-[#5FBDFF] border-2 border-accent">
+              <div className="p-6 bg-[#5FBDFF] border-2 border-black">
                 <h4 className="font-bold text-primary mb-4 flex items-center space-x-2">
                   <Icon name="BarChart3" size={20} />
                   <span>Performance Metrics</span>
